@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+backend/rag/faiss_index/
+customer_actions.log
+.pytest_cache/
+node_modules/
+frontend/dist/
+.DS_Store
